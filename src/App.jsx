@@ -1,7 +1,12 @@
 import { createRoot } from "react-dom/client";
 
+//unorder list 
 
-// const root = createRoot(document.getElementById('root'))
+createRoot(document.getElementById('root')).render(
+  <ul>
+    <li>Super popular js library</li>
+    <li>will help me be even more employable</li>
+    <li>React has a pretty cool logo</li>
+  </ul>
 
-createRoot(document.querySelector("#root")).render(<h1>Hello, React!</h1>)
-
+)
