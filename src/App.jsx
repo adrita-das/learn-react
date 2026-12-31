@@ -2,27 +2,35 @@ import { createRoot } from "react-dom/client";
 import "./App.css";
 // import { Fragment } from "react";
 
-/** Challenge: 
- * Move the `main` element into its own component called "MainContent" 
- * and render that component inside the Page component.
+
+/**
+ * Challenge:
  * 
- * Do the same with the `footer` element, moving it into a new
- * component called "Footer"
-*/
+ * - Add a `nav` > `ul` > `li` (x3). The 3 items should say:
+ *   "Pricing", "About", and "Contact"
+ */
 
 const root = createRoot(document.getElementById("root"));
 
 function Header() {
   return (
-    <header>
-      <img src="src/assets/react.svg" />
+    <header className="header">
+          <img src="src/assets/react.svg" />
+          <nav className="nav-style">
+              <ul className="nav-list">
+                  <li className="nav-list-item">Pricing</li>
+                  <li className="nav-list-item">About</li>
+                  <li className="nav-list-item">Contact</li>
+    
+              </ul>
+          </nav>
     </header>
   );
 }
 
 function MainComponent() {
   return (
-    <main>
+    <main className="main">
       <h1>Reasons I'm excited to learn React</h1>
       <ol>
         <li>
@@ -39,7 +47,7 @@ function MainComponent() {
 
 function Footer() {
   return (
-    <footer>
+    <footer className="footer">
       <small>© 2024 Adrita development. All rights reserved.</small>
     </footer>
   );
