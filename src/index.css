@@ -37,6 +37,10 @@ nav >span {
 
 main{
   padding: 60px 30px;
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT605xNO1XqwSj_-aqgvgjtTdzrumPrRx5hvCKq8sRV51nYFXXfGql_kug&s=10');
+  background-repeat: no-repeat;
+  background-position-x:right 90%;
+  background-position-y: 75%;
 
 }
 
@@ -57,4 +61,11 @@ main >h1 {
 .fact-list>li{
   margin-block: 10px;
   line-height: 19px;
+}
+
+.fact-list>li::marker{
+  color: #61DAFB;
+  font-size: 1.5rem;
+    
+
 }
